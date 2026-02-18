@@ -1,0 +1,9 @@
+body {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: rgb(254, 242, 253);
+    color: rgb(135, 207, 219);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
